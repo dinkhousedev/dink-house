@@ -1,0 +1,9 @@
+[submodule "dink-house/dink-house-admin"]
+	path = dink-house/dink-house-admin
+	url = https://github.com/Dynamic3dPM/dink-house-admin.git
+[submodule "dink-house/dink-house-db"]
+	path = dink-house/dink-house-db
+	url = https://github.com/Dynamic3dPM/dink-house-db.git
+[submodule "dink-house/dink-house-landing-dev"]
+	path = dink-house/dink-house-landing-dev
+	url = https://github.com/Dynamic3dPM/dink-house-landing-dev.git
